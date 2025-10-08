@@ -2,10 +2,9 @@ const express = require('express');
 const fetch = require('node-fetch');
 const app = express();
 
-const TRACCAR_SERVER = process.env.TRACCAR_SERVER;
-const DEVICE_ID = process.env.DEVICE_ID;
-const USER = process.env.TRACCAR_USER;
-const PASS = process.env.TRACCAR_PASS;
+const TRACCAR_SERVER = process.env.http://demo.traccar.org:5055;
+const DEVICE_ID = process.env.92455465;
+const PASS = process.env.LaTaMi;
 
 app.get('/location', async (req, res) => {
     try {
